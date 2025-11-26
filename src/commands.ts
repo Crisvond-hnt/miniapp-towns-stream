@@ -11,6 +11,10 @@ const commands = [
         name: 'time',
         description: 'Get the current time',
     },
+    {
+        name: 'showcase',
+        description: 'Open the SDK Showcase miniapp',
+    },
 ] as const satisfies PlainMessage<SlashCommand>[]
 
 export default commands
